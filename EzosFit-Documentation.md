@@ -1,2 +1,2 @@
-# Welcome to the Wiki!
-To get started, go to [Start Here](Start_Here).
+### Welcome to the Wiki!
+https://github.com/Luizboaventura1/EzosFit/wiki/Start-Here-🎈
